@@ -1,0 +1,13 @@
+The build is very simple, for a test run you need the following: breadboard, esp32, 2 push buttons, 2 potentiometers, mini joystick and some wires.
+1. Connect the Esp32 3v3 to bradboard positive, ground to breadboard ground on side 
+2. Connect Joystick 5v to breadboard positive and ground to ground on breadboard
+3. Connect Vrx to pin A3 (analog3, GPI4)
+4. Connect Vry to pin A2 (analog2, GPIO3)
+5. Connect SW to D2 (digital2, GPIO5)
+6. Wire the potentiometers, one lead on side to ground, other to positive for both
+7. Middle pin on potentiometer one to A0 (analog0, GPIO1) on potentiometer two wire it to A1 (analog1, GPIO2)
+8. Wire the 2 push buttons to D3 and D4 on one side and then on the opposite side on the diagonal wire them to ground.
+9. Connect this to a Linux PC through USB
+10. Run joystick emulator in scripts through python.
+11. Open Steam, enable game controllers and make games accept Steam input
+12. Open any game through Steam and configure your joystick

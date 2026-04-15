@@ -1,0 +1,7 @@
+The project is a 2-axis joystick that can connect through USB to any computer. 
+The joystick tracks movement on each axis using a 10k Ω potentiometer. 
+It is equipped with a total of 2 push buttons on the handle and an additional mini joystick modul on top of that. 
+The ESP32 modul receives signals from the 2 potentiometers, 2 buttons and little joystick to a calculator through USB.
+Inside the calculator, a virtual joystick is emulated using a Python script and the signals interpreted through that.
+The device will appear on Linux machines as an XBox controller and it can easily be detected by Steam, making it possible to use with a large array of games.
+
